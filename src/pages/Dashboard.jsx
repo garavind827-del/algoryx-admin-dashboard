@@ -1,7 +1,7 @@
 import {
-  DollarSign,
   FolderKanban,
   ShoppingCart,
+  IndianRupee,
   Users,
 } from 'lucide-react'
 import ActivityTimeline from '../components/dashboard/ActivityTimeline'
@@ -27,7 +27,7 @@ const dashboardStats = [
     value: '₹84,20,000',
     change: '+18%',
     subtitle: 'Monthly Revenue',
-    icon: DollarSign,
+    icon: IndianRupee,
   },
   {
     title: 'Orders',
