@@ -9,12 +9,12 @@ import {
 } from 'recharts'
 
 const revenueData = [
-  { month: 'Jan', revenue: 42000 },
-  { month: 'Feb', revenue: 48500 },
-  { month: 'Mar', revenue: 46200 },
-  { month: 'Apr', revenue: 54800 },
-  { month: 'May', revenue: 61200 },
-  { month: 'Jun', revenue: 68400 },
+  { month: 'Jan', revenue: 4200000 },
+  { month: 'Feb', revenue: 4850000 },
+  { month: 'Mar', revenue: 4620000 },
+  { month: 'Apr', revenue: 5480000 },
+  { month: 'May', revenue: 6120000 },
+  { month: 'Jun', revenue: 6840000 },
 ]
 
 function RevenueChart() {
@@ -64,7 +64,12 @@ function RevenueChart() {
                 fill: '#64748b',
                 fontSize: 12,
               }}
-              tickFormatter={(value) => `$${value / 1000}k`}
+              tickFormatter={(value) => {
+                if (value >= 100000) {
+                  return `₹${value / 100000}L`
+                }
+                return `₹${value / 1000}k`
+              }}
             />
 
             <Tooltip
@@ -80,7 +85,11 @@ function RevenueChart() {
                 backgroundColor: '#ffffff',
               }}
               formatter={(value) => [
-                `$${value.toLocaleString()}`,
+                new Intl.NumberFormat('en-IN', {
+                  style: 'currency',
+                  currency: 'INR',
+                  minimumFractionDigits: 0,
+                }).format(value),
                 'Revenue',
               ]}
             />

@@ -14,7 +14,7 @@ const activities = [
     color: 'bg-violet-100 text-violet-600',
   },
   {
-    description: 'Payment received from Olivia Martin',
+    description: 'Payment of ₹18,900 received from Olivia Martin',
     timestamp: '35 minutes ago',
     icon: CircleDollarSign,
     color: 'bg-emerald-100 text-emerald-600',

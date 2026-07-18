@@ -24,7 +24,7 @@ const dashboardStats = [
   },
   {
     title: 'Revenue',
-    value: '$84,200',
+    value: '₹84,20,000',
     change: '+18%',
     subtitle: 'Monthly Revenue',
     icon: DollarSign,

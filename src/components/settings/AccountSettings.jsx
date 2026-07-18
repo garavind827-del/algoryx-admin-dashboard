@@ -103,7 +103,7 @@ function AccountSettings() {
 
           <input
             type="text"
-            defaultValue="+91 98765 43210"
+            defaultValue="+91 91213 91173"
             className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-sm outline-none transition-all focus:border-purple-500 focus:ring-2 focus:ring-purple-200"
           />
         </div>
